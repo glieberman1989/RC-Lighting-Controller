@@ -23,6 +23,7 @@ void setup() {
   attachInterrupt(digitalPinToInterrupt(RCPin), PulseTimer, CHANGE);
 }
 void loop() {
+  delay(100);
   if (Pulses < 2100){
     PulseWidth = Pulses;
   }
